@@ -2,12 +2,12 @@
 # Do not edit release values manually.
 
 cask "nodex" do
-  version "0.5.15"
-  sha256 "a8d73c416ed6b093177a6720299f2e22767c92d9ec685916e656dbe5f36c73e9"
+  version "0.6.0"
+  sha256 "8bc0f93196fa01c04fde72c9cb2ff078902ea6acc62032119b400e2d1623aebf"
 
-  url "https://github.com/junyudev/nodex/releases/download/v#{version}/Nodex-latest-arm64.dmg"
+  url "https://dl.nodex.jyu.app/releases/v#{version}/Nodex-#{version}-arm64.dmg"
   name "Nodex"
-  desc "Block-based Agent Orchestrator"
+  desc "Cross-agent workspace and notebook"
   homepage "https://nodex.jyu.app/"
 
   livecheck do
