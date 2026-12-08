@@ -2,8 +2,8 @@
 # Do not edit release values manually.
 
 cask "nodex" do
-  version "0.6.2"
-  sha256 "98558f273c5ad0f08a306b96faaa7519f0b2876690131c969bf9e2ff84f92055"
+  version "0.6.3"
+  sha256 "fcc6ad6530d6d29ff2b68898f49729582ae017bb475669359440ae8f3e655f74"
 
   url "https://dl.nodex.jyu.app/releases/v#{version}/Nodex-#{version}-arm64.dmg"
   name "Nodex"
